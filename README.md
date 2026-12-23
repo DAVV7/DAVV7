@@ -89,5 +89,6 @@ I enjoy exploring technologies, developing web applications, and experimenting w
 <div align="center">
 
 **Thanks for visiting my profile!**
+<br>
 <sub>_Designed and maintained by David M.A · 2026_</sub>
 </div>
