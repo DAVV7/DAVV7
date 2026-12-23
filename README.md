@@ -1,4 +1,4 @@
-![David M.A - Developer Banner](img/banner.gif)
+![David M.A - Developer Banner](img/banner1.gif)
 
 <div align="center">
 <a href="https://instagram.com/dav_vox" target="_blank">
