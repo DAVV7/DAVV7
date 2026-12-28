@@ -55,7 +55,6 @@ I enjoy exploring technologies, developing web applications, and experimenting w
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="38" alt="Laravel" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="38" alt="Flutter" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="38" alt="Node.js" />
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="38" alt="supabase" />
 </div>
 
 **Databases & Infrastructure**
@@ -65,6 +64,8 @@ I enjoy exploring technologies, developing web applications, and experimenting w
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="38" alt="SQLite" />
   <img src="https://cdn.simpleicons.org/cloudflare/F38020" height="38" alt="Cloudflare" />
   <img src="https://cdn.simpleicons.org/vercel/000000" height="38" alt="Vercel" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="38" alt="supabase" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="38" alt="vscode" />
 </div>
 
 ---
