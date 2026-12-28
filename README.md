@@ -62,10 +62,9 @@ I enjoy exploring technologies, developing web applications, and experimenting w
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="38" alt="PostgreSQL" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="38" alt="SQLite" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="38" alt="supabase" />
   <img src="https://cdn.simpleicons.org/cloudflare/F38020" height="38" alt="Cloudflare" />
   <img src="https://cdn.simpleicons.org/vercel/000000" height="38" alt="Vercel" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="38" alt="supabase" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="38" alt="vscode" />
 </div>
 
 ---
